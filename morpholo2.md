@@ -18,7 +18,7 @@ Different sensors can be used to detect the target or movement.
 
 - **IR Sensor** – Detects objects using infrared radiation.![IR Sensor diagram](https://tse1.mm.bing.net/th/id/OIP.xnE31hVGsBKqdgUt_6AgegHaHa?w=191&h=191&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3)
 - **Ultrasonic Sensor** – Measures distance using ultrasonic waves.![Ultrasonic Sensor](https://tse4.mm.bing.net/th/id/OIP.UCk1EoUcqEtPBqQV5T8GRgHaHa?w=187&h=187&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3)
-- **Proximity Sensor** – Detects the presence of a nearby object.![](url)
+- **Proximity Sensor** – Detects the presence of a nearby object.![pr](url)
 - **Optical Flow Sensor** – Detects movement by tracking changes in images.![alt](url)
 
 ## 2. Process Data from Sensor
