@@ -25,7 +25,7 @@
       <td>ESP32 Controller</td>
       <td>ESP32 Development Board</td>
       <td>Bluetooth/Wi-Fi enabled, 3.3V logic</td>
-      <td>1</td><td></td><td></td><td></td>
+      <td>2</td><td></td><td></td><td></td>
     </tr>
     <tr>
       <td>2</td><td></td><td></td>
